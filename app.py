@@ -68,6 +68,3 @@ if uploaded_file is not None:
     os.unlink(tmp_path)
 
 st.markdown("---")
-st.markdown("**Project Team:** Ms. Vidhi Deshmukh, Ms. Tejshree Dixit, Ms. Snehal Nikhate")
-st.markdown("**Faculty Mentor:** Ms. Neeta Choudhary")
-st.markdown("**Technical Reviewer:** Mr. Harsh Magar")

@@ -36,11 +36,6 @@ Upload a .wav audio file of infant cry, and the system will predict the cry type
 - CNN model trained on MFCC features
 - Classes: belly_pain, burping, cold_hot, discomfort, hungry, lonely, scared, tired
 
-## Project Team
-- Intern Developers: Ms. Vidhi Deshmukh, Ms. Tejshree Dixit, Ms. Snehal Nikhate
-- Faculty Mentor: Ms. Neeta Choudhary
-- Technical Reviewer: Mr. Harsh Magar
-
 ## Success Criteria
 - ≥ 80% accuracy
 - Proper preprocessing and feature extraction
